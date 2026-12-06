@@ -2,7 +2,7 @@
 
 English · [中文](stories.zh.md)
 
-Each story ends with what to copy and, where relevant, what *not* to copy. Sources: [SOURCES.md](../SOURCES.md).
+Each story ends with what to copy and, where relevant, what *not* to copy. Sources: [SOURCES.md](SOURCES.md).
 
 ## 1. Steve Jobs, age 12: a phone call to HP's co-founder
 He needed parts for a frequency counter, found Bill Hewlett in the Palo Alto phone book, and called his home. They talked for about 20 minutes; Hewlett gave him the parts *and* a summer job on the assembly line. Jobs later said most people never get such experiences because they never ask.

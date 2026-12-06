@@ -2,7 +2,7 @@
 
 English · [中文](why-it-works.zh.md)
 
-Each rule in this skill rests on an experiment, a well-known book, or a real person's story. Use this file to explain the *why* to the user in one line when it helps them trust a fix. Full citations: [SOURCES.md](../SOURCES.md).
+Each rule in this skill rests on an experiment, a well-known book, or a real person's story. Use this file to explain the *why* to the user in one line when it helps them trust a fix. Full citations: [SOURCES.md](SOURCES.md).
 
 | Step | What we do | Why it works | Evidence |
 |---|---|---|---|

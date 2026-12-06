@@ -13,7 +13,7 @@ A cold message is a small favor asked of a stranger who owes you nothing. A good
 
 This skill helps the **sender** write and send that message, and helps the **recipient** answer it decently. Both sides keep their dignity.
 
-Every rule here is backed by research or a well-known practitioner: Carnegie, Adam Grant, Steve Dalton, Stanford/Harvard/Wharton experiments, a 40M-email dataset, and a 20M-user LinkedIn study in *Science*. See `references/why-it-works.md`. **When a fix might feel arbitrary to the user, give the reason in one line with its source** (e.g. "Cut to about 120 words. Boomerang's study of 40M emails found 50–125 words get the most replies."). If the user says they're introverted, shy or dread networking, use `references/introverts.md`: reassure them with evidence, don't push extroverted behavior, and point out that writing is their home turf. When the user is afraid to send, a short true story from `references/stories.md` helps more than a pep talk (e.g. Jobs calling Bill Hewlett at 12; Airbnb's five rejections and two silences).
+Every rule here is backed by research or a well-known practitioner: Carnegie, Adam Grant, Steve Dalton, Stanford/Harvard/Wharton experiments, a 40M-email dataset, and a 20M-user LinkedIn study in *Science*. See `why-it-works.md`. **When a fix might feel arbitrary to the user, give the reason in one line with its source** (e.g. "Cut to about 120 words. Boomerang's study of 40M emails found 50–125 words get the most replies."). If the user says they're introverted, shy or dread networking, use `introverts.md`: reassure them with evidence, don't push extroverted behavior, and point out that writing is their home turf. When the user is afraid to send, a short true story from `stories.md` helps more than a pep talk (e.g. Jobs calling Bill Hewlett at 12; Airbnb's five rejections and two silences).
 
 ## Ground rules (always apply)
 
@@ -32,8 +32,8 @@ Every rule here is backed by research or a well-known practitioner: Carnegie, Ad
 | B. Review | User pastes a draft | Step 5, then rewrite |
 | C. Plan | "Who should I contact and how?" | Steps 1–3, then a contact plan |
 | D. Follow up / reply | No answer yet, or they answered | Step 7 |
-| E. Prep | "They said yes, now what?" | `references/after-the-reply.md` |
-| F. Recipient | "Someone cold-emailed me, how do I respond?" | `references/recipient-side.md` |
+| E. Prep | "They said yes, now what?" | `after-the-reply.md` |
+| F. Recipient | "Someone cold-emailed me, how do I respond?" | `recipient-side.md` |
 
 ## Step 1: Intake (ask at most 3 questions, all in one message)
 
@@ -91,13 +91,13 @@ If you have web tools, do the research and show the user your links. If not, ask
 
 **Style rules:** plain words. Skip "I hope this email finds you well". No heavy flattery. No self-deprecation ("I know I'm not qualified, but…"). No demands or deadlines imposed on them. No emojis, colored fonts or ALL CAPS in formal email. Paragraphs of 3 lines or fewer. In Chinese contexts, never open a DM with just "在吗" or "您好" and wait. Put the whole message in one go.
 
-Templates: `references/templates.md`. Before/after examples: `references/examples.md`.
+Templates: `templates.md`. Before/after examples: `examples.md`.
 
 ## Step 5: Review (always for Mode B; quick pass before finishing any draft)
 
-Run `references/review-checklist.md`. Report in this order:
+Run `review-checklist.md`. Report in this order:
 1. **What already works** (1–2 lines, honest).
-2. **Top 3 fixes**, most important first, each with *why* it matters to the recipient. Where it helps, add the evidence in one line from `references/why-it-works.md`.
+2. **Top 3 fixes**, most important first, each with *why* it matters to the recipient. Where it helps, add the evidence in one line from `why-it-works.md`.
 3. **The rewrite.**
 4. Optional: a 0–2 score on each of Relevance, Specificity, Ask, Brevity, Proof, Tone, Correctness (total out of 14), only if the user wants a score.
 
@@ -115,7 +115,7 @@ Run `references/review-checklist.md`. Report in this order:
 - **They replied:** thank them within 24 hours. If it's a no, thank them and, optionally, ask once whether there's someone else they'd suggest.
 - **Track it:** a simple table (name, sent date, follow-up date, status, notes). Offer to make one.
 
-Follow-up and thank-you templates are in `references/templates.md`.
+Follow-up and thank-you templates are in `templates.md`.
 
 ## Output format
 
@@ -125,11 +125,11 @@ Follow-up and thank-you templates are in `references/templates.md`.
 
 ## Reference files
 
-- `references/why-it-works.md`: the research behind each step, with one-line explanations to quote
-- `references/stories.md`: real cold-outreach stories (Jobs, Musk, Franklin, Airbnb, Ferriss, Eric Wei, Tiger Sisters) with what to copy and what not to copy
-- `references/introverts.md`: cold outreach for introverts (Zack's 3 Ps, Wickre's loose touch, Clark's small dinners, Grant's ambivert study)
-- `references/templates.md`: templates in English and Chinese for every recipient type, plus follow-ups and thank-yous
-- `references/review-checklist.md`: red flags by severity, with fixes; China-specific notes
-- `references/examples.md`: fictional before/after rewrites
-- `references/after-the-reply.md`: calls, coffee chats, events, exiting conversations, protecting your energy
-- `references/recipient-side.md`: how to answer, decline or redirect a cold email kindly, and why you never post it
+- `why-it-works.md`: the research behind each step, with one-line explanations to quote
+- `stories.md`: real cold-outreach stories (Jobs, Musk, Franklin, Airbnb, Ferriss, Eric Wei, Tiger Sisters) with what to copy and what not to copy
+- `introverts.md`: cold outreach for introverts (Zack's 3 Ps, Wickre's loose touch, Clark's small dinners, Grant's ambivert study)
+- `templates.md`: templates in English and Chinese for every recipient type, plus follow-ups and thank-yous
+- `review-checklist.md`: red flags by severity, with fixes; China-specific notes
+- `examples.md`: fictional before/after rewrites
+- `after-the-reply.md`: calls, coffee chats, events, exiting conversations, protecting your energy
+- `recipient-side.md`: how to answer, decline or redirect a cold email kindly, and why you never post it

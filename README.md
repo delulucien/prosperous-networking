@@ -66,9 +66,21 @@
 
 ### 快速开始
 
-**Claude（支持 Skills 的版本）：** 下载 zip，作为自定义 Skill 上传；Claude Code 用户把文件夹复制到 `~/.claude/skills/prosperous-networking/`。
+**最省事：一句话让 AI 帮你装。** 在 Claude Code（或其他能运行命令的 AI 助手）里粘贴：
 
-**其他大模型：** 把 `SKILL.md`（以及需要的 `references/` 文件）粘贴进对话即可。
+```
+请帮我安装并配置这个 GitHub 仓库里的 AI Skill：https://github.com/delulucien/prosperous-networking
+```
+
+**手动安装（Claude Code）：**
+
+```bash
+git clone https://github.com/delulucien/prosperous-networking ~/.claude/skills/prosperous-networking
+```
+
+**Claude 网页版 / App：** 点仓库页面右上角的 **Code → Download ZIP**，在 Claude 的设置里作为自定义 Skill 上传（需要你的套餐支持 Skills）。
+
+**其他大模型（ChatGPT、Kimi、豆包等）：** 把 `SKILL.md` 的内容粘贴进对话，需要时再贴对应的参考文件。
 
 **试试这样说：**
 - “帮我给 [某教授] 写一封套磁信，我是……”
@@ -120,14 +132,14 @@ Airbnb 早年找了 7 位投资人：5 个拒绝，2 个没回。再好的邮件
 ### 深入阅读
 
 不想用 AI，也可以直接读：
-- 🫣 [内向者的 cold outreach 指南](references/introverts.zh.md)：冷邮件本来就是内向者的主场
-- 📖 [为什么这样写有效](references/why-it-works.zh.md)：每一步背后的心理学
-- 🌟 [名人故事](references/stories.zh.md)：乔布斯、马斯克、富兰克林、Airbnb……
-- 📋 [邮件修改清单](references/review-checklist.zh.md)：发送前对照检查
-- ✉️ [模板](references/templates.md)：中英双语
-- ✏️ [修改前后对比](references/examples.md)
-- ☕ [对方回复之后](references/after-the-reply.zh.md)
-- 🤝 [收件人指南](references/recipient-side.zh.md)
+- 🫣 [内向者的 cold outreach 指南](introverts.zh.md)：冷邮件本来就是内向者的主场
+- 📖 [为什么这样写有效](why-it-works.zh.md)：每一步背后的心理学
+- 🌟 [名人故事](stories.zh.md)：乔布斯、马斯克、富兰克林、Airbnb……
+- 📋 [邮件修改清单](review-checklist.zh.md)：发送前对照检查
+- ✉️ [模板](templates.md)：中英双语
+- ✏️ [修改前后对比](examples.md)
+- ☕ [对方回复之后](after-the-reply.zh.md)
+- 🤝 [收件人指南](recipient-side.zh.md)
 
 ### 作者的话
 
@@ -161,28 +173,29 @@ Dale Carnegie (*How to Win Friends and Influence People*, 30M+ copies) · Adam G
 6. **Small ask, short email.** Foot-in-the-door (Freedman & Fraser, 1966); 50–125 words get the most replies (Boomerang).
 7. **Follow up once, then let go.** Airbnb heard five no's and two silences from seven investors; silence often isn't about you (Milkman et al., 2015).
 
-Details: [Why it works](references/why-it-works.md) · [Stories](references/stories.md)
+Details: [Why it works](why-it-works.md) · [Stories](stories.md)
 
 ### Install
 
-- **Claude:** upload the zipped folder as a custom skill, or for Claude Code copy it to `~/.claude/skills/prosperous-networking/`
-- **Any LLM:** paste `SKILL.md` (plus any `references/` files you need)
+- **One sentence:** in Claude Code (or any AI agent that can run commands), paste: `Please install and configure the AI skill in this GitHub repo: https://github.com/delulucien/prosperous-networking`
+- **Claude Code, manually:** `git clone https://github.com/delulucien/prosperous-networking ~/.claude/skills/prosperous-networking`
+- **Claude web/app:** Code → Download ZIP, then upload it as a custom skill in Claude's settings (if your plan supports skills)
+- **Any other LLM:** paste `SKILL.md` into the chat, plus whichever reference files you need
 
 ### What's inside
 
 ```
 prosperous-networking/
-├── SKILL.md                   # the workflow (start here)
-├── SOURCES.md                 # every study, book, story and podcast cited
-├── references/
-│   ├── why-it-works(.zh).md   # the psychology behind each step
-│   ├── introverts(.zh).md     # cold outreach for introverts
-│   ├── stories(.zh).md        # Jobs, Musk, Franklin, Airbnb, Ferriss, Eric Wei, Tiger Sisters
-│   ├── templates.md           # EN + 中文 templates
-│   ├── review-checklist(.zh).md
-│   ├── examples.md            # fictional before/after rewrites
-│   ├── after-the-reply(.zh).md
-│   └── recipient-side(.zh).md
+├── SKILL.md                  # the workflow (start here)
+├── SOURCES.md                # every study, book, story and podcast cited
+├── why-it-works(.zh).md      # the psychology behind each step
+├── introverts(.zh).md        # cold outreach for introverts
+├── stories(.zh).md           # Jobs, Musk, Franklin, Airbnb, Ferriss, Eric Wei, Tiger Sisters
+├── templates.md              # EN + 中文 templates
+├── review-checklist(.zh).md
+├── examples.md               # fictional before/after rewrites
+├── after-the-reply(.zh).md
+├── recipient-side(.zh).md
 ├── README.md
 └── LICENSE
 ```

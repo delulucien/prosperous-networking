@@ -2,7 +2,7 @@
 
 [English](stories.md) · 中文
 
-每个故事后面都附上“我们能学什么”，以及“哪些地方不建议学”。来源见 [SOURCES.md](../SOURCES.md)。
+每个故事后面都附上“我们能学什么”，以及“哪些地方不建议学”。来源见 [SOURCES.md](SOURCES.md)。
 
 ---
 
